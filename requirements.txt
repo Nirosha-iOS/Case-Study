@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+pypdf
+requests
+scikit-learn
+pandas
+numpy
+pytest
+httpx           # required by FastAPI's TestClient in backend/tests/test_api.py
+matplotlib      # only used by make_results.py, for the two summary figures
+
+# torch is not on this list because Windows CPU wheels need the PyTorch index.
+# Install separately with:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu

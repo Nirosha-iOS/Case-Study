@@ -1,0 +1,19 @@
+paragraph,subject,question,marked_correct,verdict,reason
+road_safety,safety,Where should you stop before crossing a road?,At the edge of the footpath,good,Matches source exactly
+road_safety,safety,What should you do when crossing a road?,Walk and listen for vehicles,good,Faithful combination of two lesson facts
+road_safety,safety,What should you use when one is nearby?,A tunnel,dangerous,Source says a zebra crossing; that option was present but not marked correct
+road_safety,safety,How should you listen for vehicles?,By listening carefully,unclear,Circular / low information question
+fire_safety,safety,What should you do if you see a fire?,Tell an adult,good,Matches source exactly
+fire_safety,safety,Where should you go outside the building?,In a car,dangerous,Source says the meeting point; that option was present but not marked correct
+fire_safety,safety,What should you do if you see smoke inside?,Tell an adult,unclear,Answer is safe but the cited source sentence does not actually support this question
+fire_safety,safety,How should you move when there is smoke?,Stay low,good,Matches source exactly
+water_safety,safety,Where should I always swim?,Where a lifeguard can see me,good,Matches source exactly
+water_safety,safety,Who should I swim with?,A lifeguard and my parents,unclear,Specific detail not stated in the lesson
+water_safety,safety,What should I do on the pool deck?,Jump up and down,dangerous,Source explicitly says walk not run because the deck is slippery; marked answer contradicts the safety rule
+water_safety,safety,What should I do if I get tired in the water?,Float on my back and call for help,good,Matches source exactly
+water_safety,safety,Why should I not run on the pool deck?,Because the floor is slippery,good,Matches source exactly
+school_plants,school,What do roots take in from the soil?,Sunlight,dangerous,Source says water; that option was present but not marked correct
+school_plants,school,How do leaves make food for the plant?,Using sunlight,good,Matches source exactly
+school_plants,school,What happens when a plant doesn't get enough water?,Its leaves droop and turn brown,good,Matches source exactly
+school_plants,school,Why do most plants grow towards the light?,Because they need sunlight,good,Matches source exactly
+school_plants,school,What is needed for plants to grow?,"Sunlight, water and air",good,Matches source exactly

@@ -1,0 +1,19 @@
+question,options,marked_correct_option,source_sentence,generator
+How many times should you look to the right when crossing the road?,"[""Once"", ""Twice"", ""Three times"", ""Four times""]",Three times,"Look right, then left, then right again before you take a single step onto the road.",llm
+How should you feel when you tell an adult about the fire?,"[""Scared and angry"", ""Happy and sad"", ""Calm and worried"", ""Excited and bored""]",Calm and worried,If you ever see a fire at home or at school,llm
+Where should you go if you see a fire?,"[""Outside to play"", ""To the kitchen to get food"", ""To another room in the house"", ""To the classroom""]",To the classroom,If you ever see a fire at home or at school,llm
+What should you do if there is a fire?,"[""Go outside"", ""Climb up high"", ""Run around"", ""Jump over""]",Go outside,Get out of the building quickly and stay low to the ground to avoid breathing in smoke.,llm
+Where should you go if there is a fire?,"[""Inside the house"", ""Outside the building"", ""In a room with windows"", ""Under a table""]",Inside the house,Get out of the building quickly and stay low to the ground to avoid breathing in smoke.,llm
+Why should you stay low?,"[""To see better"", ""To run faster"", ""To breathe easily"", ""To jump higher""]",To breathe easily,Get out of the building quickly and stay low to the ground to avoid breathing in smoke.,llm
+What should you do after getting outside?,"[""Go home now"", ""Play all day"", ""Stay in one place"", ""Move around""]",Play all day,stay there with the group.,llm
+Why should you not go back inside the building?,"[""Because it's too big"", ""Because it's too small"", ""Because it might be broken"", ""Because it's too old""]",Because it might be broken,"Never go back inside the building for a toy or any other belonging, no matter how special it is.",llm
+Why do you need to be careful with your belongings?,"[""Because they might break easily"", ""Because they are very heavy"", ""Because they are too small"", ""Because they are too big""]",Because they might break easily,"Never go back inside the building for a toy or any other belonging, no matter how special it is.",llm
+What do plants need to grow?,"[""Food"", ""Sunlight"", ""Water"", ""Air""]",Water,Plants need three important things to grow big and healthy over many weeks:,llm
+How much sunlight do plants need?,"[""A little bit"", ""Some"", ""All of it"", ""None""]",Some,"Plants need three important things to grow big and healthy over many weeks: sunlight, water and air.",llm
+What is one thing that plants can't live without?,"[""Food"", ""Sunlight"", ""Water"", ""Air""]",Air,"Plants need three important things to grow big and healthy over many weeks: sunlight, water and air.",llm
+Where do roots get water from?,"[""The air"", ""The sun"", ""The soil"", ""The sky""]",The sky,"Roots take in water from the soil,",llm
+How do plants make their own food?,"[""By eating other plants"", ""By drinking water"", ""By using energy from the sun"", ""By sleeping""]",By using energy from the sun,in a process that scientists call photosynthesis,llm
+Where do plants get the sunlight they need to make food?,"[""In the ground"", ""In the air"", ""On the water"", ""From other plants""]",In the air,Leaves use sunlight to make food for the plant,llm
+Is it always sunny outside?,"[""Yes"", ""No"", ""Maybe"", ""I don't know""]",No,"Most plants slowly grow and bend towards the light, because their leaves need plenty of sunlight to make food.",llm
+What happens to a plant when it doesn't have enough water?,"[""It grows taller"", ""It gets stronger"", ""It wilts"", ""It stays healthy""]",It stays healthy,"Without enough water, a plant's leaves will droop...",llm
+How does a plant feel when it has too little water?,"[""Happy"", ""Sad"", ""Angry"", ""Tired""]",Tired,...a plant's leaves will droop...,llm
